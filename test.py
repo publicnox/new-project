@@ -6,3 +6,6 @@ def another_func():
 
 def func2():
     return 2
+    
+def func1():
+    return 1
