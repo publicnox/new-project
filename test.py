@@ -3,3 +3,6 @@ def some_func(x, y):
 
 def another_func():
     return
+
+def func2():
+    return 2
